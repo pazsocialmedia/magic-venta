@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T05:50:15.444Z",
+    "generatedAt": "2026-12-16T20:58:01.740Z",
     "cotizacion": {
       "usdToUyu": 43,
       "fuente": "BROU (uy.dolarapi.com)",
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-16",
       "stale": false
     },
     "totalCartas": 2011,
@@ -569,8 +569,8 @@
       "image": "https://cards.scryfall.io/normal/front/0/1/019b51b0-e5c6-4208-922b-7736686dddcd.jpg?1783915059",
       "imageSmall": "https://cards.scryfall.io/small/front/0/1/019b51b0-e5c6-4208-922b-7736686dddcd.jpg?1783915059",
       "scryfallUri": "https://scryfall.com/card/woe/242/agathas-soul-cauldron?utm_source=api",
-      "priceUsd": 54.99,
-      "priceUyu": 2365,
+      "priceUsd": 49.99,
+      "priceUyu": 2150,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/wilds-of-eldraine/agathas-soul-cauldron"
     },
@@ -714,8 +714,8 @@
       "image": "https://cards.scryfall.io/normal/front/5/4/54bf48d4-e350-4ca7-87da-ce04fefd4610.jpg?1783913021",
       "imageSmall": "https://cards.scryfall.io/small/front/5/4/54bf48d4-e350-4ca7-87da-ce04fefd4610.jpg?1783913021",
       "scryfallUri": "https://scryfall.com/card/mkc/94/alandra-sky-dreamer?utm_source=api",
-      "priceUsd": 11.99,
-      "priceUyu": 516,
+      "priceUsd": 12.99,
+      "priceUyu": 559,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/murders-at-karlov-manor-commander-decks/alandra-sky-dreamer"
     },
@@ -5451,8 +5451,8 @@
       "image": "https://cards.scryfall.io/normal/front/8/1/81d6b979-251a-4736-86f0-35a6c8b492c9.jpg?1783914194",
       "imageSmall": "https://cards.scryfall.io/small/front/8/1/81d6b979-251a-4736-86f0-35a6c8b492c9.jpg?1783914194",
       "scryfallUri": "https://scryfall.com/card/ltc/509/call-forth-the-tempest?utm_source=api",
-      "priceUsd": 24.99,
-      "priceUyu": 1075,
+      "priceUsd": 22.99,
+      "priceUyu": 989,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/the-lord-of-the-rings-tales-of-middle-earth-commander-decks-variants/call-forth-the-tempest-0509-borderless-foil"
     },
@@ -6806,8 +6806,8 @@
       "image": "https://cards.scryfall.io/normal/front/5/1/513d4c36-6ad4-4ee9-b161-3136eb59504f.jpg?1783936560",
       "imageSmall": "https://cards.scryfall.io/small/front/5/1/513d4c36-6ad4-4ee9-b161-3136eb59504f.jpg?1783936560",
       "scryfallUri": "https://scryfall.com/card/dds/58/coat-of-arms?utm_source=api",
-      "priceUsd": 15.99,
-      "priceUyu": 688,
+      "priceUsd": 16.99,
+      "priceUyu": 731,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/duel-decks-mind-vs-might/coat-of-arms"
     },
@@ -22652,8 +22652,8 @@
       "image": "https://cards.scryfall.io/normal/front/e/f/ef1e1dff-b559-441d-8df3-b6a418066aca.jpg?1783923845",
       "imageSmall": "https://cards.scryfall.io/small/front/e/f/ef1e1dff-b559-441d-8df3-b6a418066aca.jpg?1783923845",
       "scryfallUri": "https://scryfall.com/card/neo/199/kodama-of-the-west-tree?utm_source=api",
-      "priceUsd": 27.99,
-      "priceUyu": 1204,
+      "priceUsd": 24.99,
+      "priceUyu": 1075,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/kamigawa-neon-dynasty/kodama-of-the-west-tree"
     },
@@ -29694,8 +29694,8 @@
       "image": "https://cards.scryfall.io/normal/front/6/e/6efb6a69-562c-4d95-858d-b067444cfd7e.jpg?1783916235",
       "imageSmall": "https://cards.scryfall.io/small/front/6/e/6efb6a69-562c-4d95-858d-b067444cfd7e.jpg?1783916235",
       "scryfallUri": "https://scryfall.com/card/ltr/247/palant%C3%ADr-of-orthanc?utm_source=api",
-      "priceUsd": 22.99,
-      "priceUyu": 989,
+      "priceUsd": 23.99,
+      "priceUyu": 1032,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/the-lord-of-the-rings-tales-of-middle-earth/palantir-of-orthanc"
     },
@@ -31385,8 +31385,8 @@
       "image": "https://cards.scryfall.io/normal/front/f/6/f63d54c1-1b20-48c4-871d-0bb15e608996.jpg?1783941793",
       "imageSmall": "https://cards.scryfall.io/small/front/f/6/f63d54c1-1b20-48c4-871d-0bb15e608996.jpg?1783941793",
       "scryfallUri": "https://scryfall.com/card/m11/194/protean-hydra?utm_source=api",
-      "priceUsd": 5.99,
-      "priceUyu": 258,
+      "priceUsd": 5.49,
+      "priceUyu": 236,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/2011-core-set/protean-hydra"
     },
@@ -45343,8 +45343,8 @@
       "image": "https://cards.scryfall.io/normal/front/c/3/c3fd1a59-4ade-459f-90d2-1fc67d6d1384.jpg?1783934255",
       "imageSmall": "https://cards.scryfall.io/small/front/c/3/c3fd1a59-4ade-459f-90d2-1fc67d6d1384.jpg?1783934255",
       "scryfallUri": "https://scryfall.com/card/c18/228/unwinding-clock?utm_source=api",
-      "priceUsd": 21.99,
-      "priceUyu": 946,
+      "priceUsd": 22.99,
+      "priceUyu": 989,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/commander-2018/unwinding-clock"
     },
@@ -47786,8 +47786,8 @@
       "image": "https://cards.scryfall.io/normal/front/c/c/cc765da4-4bca-4250-80e4-05575d6fa98c.jpg?1783911904",
       "imageSmall": "https://cards.scryfall.io/small/front/c/c/cc765da4-4bca-4250-80e4-05575d6fa98c.jpg?1783911904",
       "scryfallUri": "https://scryfall.com/card/otc/214/world-shaper?utm_source=api",
-      "priceUsd": 7.99,
-      "priceUyu": 344,
+      "priceUsd": 8.49,
+      "priceUyu": 365,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/outlaws-of-thunder-junction-commander-decks/world-shaper"
     },
@@ -48053,8 +48053,8 @@
       "image": "https://cards.scryfall.io/normal/front/5/4/54f449ff-4025-465e-9ec5-a5cf42c4c9d3.jpg?1783923052",
       "imageSmall": "https://cards.scryfall.io/small/front/5/4/54f449ff-4025-465e-9ec5-a5cf42c4c9d3.jpg?1783923052",
       "scryfallUri": "https://scryfall.com/card/snc/260/xanders-lounge?utm_source=api",
-      "priceUsd": 19.99,
-      "priceUyu": 860,
+      "priceUsd": 20.99,
+      "priceUyu": 903,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/streets-of-new-capenna/xanders-lounge"
     },
@@ -48254,8 +48254,8 @@
       "image": "https://cards.scryfall.io/normal/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.jpg?1783918331",
       "imageSmall": "https://cards.scryfall.io/small/front/0/9/09ed98e1-898b-494b-a27d-7c1ab28cd9f1.jpg?1783918331",
       "scryfallUri": "https://scryfall.com/card/dmr/431/yawgmoth-thran-physician?utm_source=api",
-      "priceUsd": 39.99,
-      "priceUyu": 1720,
+      "priceUsd": 37.99,
+      "priceUyu": 1634,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/dominaria-remastered-variants/yawgmoth-thran-physician-borderless"
     },
