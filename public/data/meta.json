@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T17:37:10.525Z",
+  "generatedAt": "2026-12-19T16:54:05.709Z",
   "cotizacion": {
     "usdToUyu": 43,
     "fuente": "BROU (uy.dolarapi.com)",
-    "fecha": "2026-12-18",
+    "fecha": "2026-12-19",
     "stale": false
   },
   "totalCartas": 2011,
