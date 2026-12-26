@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T18:37:45.394Z",
+    "generatedAt": "2026-12-26T17:35:58.036Z",
     "cotizacion": {
       "usdToUyu": 43,
       "fuente": "BROU (uy.dolarapi.com)",
-      "fecha": "2026-12-25",
+      "fecha": "2026-12-26",
       "stale": false
     },
     "totalCartas": 2011,
@@ -40376,8 +40376,8 @@
       "image": "https://cards.scryfall.io/normal/front/4/e/4ebb97da-e4d5-41ba-9a70-2a1de91f513c.jpg?1783911868",
       "imageSmall": "https://cards.scryfall.io/small/front/4/e/4ebb97da-e4d5-41ba-9a70-2a1de91f513c.jpg?1783911868",
       "scryfallUri": "https://scryfall.com/card/otc/324/sunhome-fortress-of-the-legion?utm_source=api",
-      "priceUsd": 0.59,
-      "priceUyu": 25,
+      "priceUsd": 0.69,
+      "priceUyu": 30,
       "priceSource": "cardkingdom",
       "ckUrl": "https://www.cardkingdom.com/mtg/outlaws-of-thunder-junction-commander-decks/sunhome-fortress-of-the-legion"
     },
